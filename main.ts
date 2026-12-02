@@ -11,3 +11,4 @@ chmodSync("/output/entry.txt", 0o644);
 console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
 console.log(LINE);
 // Entry written: one line, UTF-8, inside the competition's character gate.
+// The joke lands on the 1% battery: a phone's last words, judging its owner.
